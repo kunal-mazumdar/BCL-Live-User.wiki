@@ -1,4 +1,4 @@
-## BCL-Live User App : Scope
+## BCL-Live Scorer App : Scope
 
 **Home Page Menus**
 
