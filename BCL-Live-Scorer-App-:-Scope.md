@@ -5,7 +5,7 @@
 * Teams
 * Squad
 * Fixtures
-    * Final XI - Match wise
+    * Final XI - Match wise (Deferred)
     * Match overs
 * Live Score/Wicket Update
     * Current Batsman
